@@ -1,0 +1,22 @@
+name: ruoyi-vue-pro-dev
+
+services:
+  mysql:
+    extends:
+      file: ./backend/script/docker-compose/docker-compose.yml
+      service: mysql
+  redis:
+    extends:
+      file: ./backend/script/docker-compose/docker-compose.yml
+      service: redis
+  yudao-server:
+    extends:
+      file: ./backend/script/docker-compose/docker-compose.yml
+      service: yudao-server
+    image: ruoyi-vue-pro-backend:dev
+    ports:
+      - "127.0.0.1:48080:48080"
+
+volumes:
+  mysql-data:
+  redis-data:

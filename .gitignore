@@ -1,0 +1,7 @@
+node_modules/
+dist/
+target/
+.flattened-pom.xml
+.env
+.env.local
+*.log
